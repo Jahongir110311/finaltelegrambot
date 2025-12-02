@@ -1,2 +1,3 @@
+import "./src/bot/bot.js"
 
-console.log("bot ishga tushdi...");
+console.log("dastur ishga tushdi...");
